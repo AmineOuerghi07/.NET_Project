@@ -1,0 +1,6 @@
+@SpaceOptima_API_Manufactor_HostAddress = http://localhost:5016
+
+GET {{SpaceOptima_API_Manufactor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

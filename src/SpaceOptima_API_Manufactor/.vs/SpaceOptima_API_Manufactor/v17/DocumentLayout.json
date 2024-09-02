@@ -1,0 +1,631 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EABE760-AC3F-4D65-99EE-33014592A919}|..\\..\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\tests\\applicationunittests\\users\\commands\\create\\createusercommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5E3FE5-EF73-425C-BCE6-27A9EAC3E44A}|..\\Application\\Application.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EABE760-AC3F-4D65-99EE-33014592A919}|..\\..\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\tests\\applicationunittests\\applicationunittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EABE760-AC3F-4D65-99EE-33014592A919}|..\\..\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\tests\\applicationunittests\\users\\commands\\delete\\deleteusercommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96B26B94-5B50-494B-81FF-2D3DE1BD0DAB}|..\\..\\tests\\ArchitectureTests\\ArchitectureTests.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\tests\\architecturetests\\architcturetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\spaceoptima_api_manufactor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\spaceoptima_api_manufactor\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\spaceoptima_api_manufactor\\optionssetup\\jwtbearerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:optionssetup\\jwtbearerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\spaceoptima_api_manufactor\\optionssetup\\jwtconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:optionssetup\\jwtconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\spaceoptima_api_manufactor\\optionssetup\\multiauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:optionssetup\\multiauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|c:\\users\\wicked\\downloads\\so_work  sso\\so_work\\src\\spaceoptima_api_manufactor\\constants\\constantstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:constants\\constantstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\JwtProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Repositories\\Base\\BaseRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\MfaProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Create\\CreateUserCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Enum\\UserStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\JwtOptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Common\\Errors\\Errors.User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Common\\Errors\\Errors.Authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Constants\\ConstantErrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Primitives\\ValueObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Primitives\\Entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\OktaResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginMfa\\LoginMfaCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Delete\\DeleteUserCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Delete\\DeleteUserCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Create\\CreateUserCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Constants\\ConstantsKeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\OktaProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Abstractions\\IOktaProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 136,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 185,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeleteUserCommandHandlerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ApplicationUnitTests\\Users\\Commands\\Delete\\DeleteUserCommandHandlerTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\tests\\ApplicationUnitTests\\Users\\Commands\\Delete\\DeleteUserCommandHandlerTests.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ApplicationUnitTests\\Users\\Commands\\Delete\\DeleteUserCommandHandlerTests.cs",
+              "RelativeToolTip": "..\\..\\tests\\ApplicationUnitTests\\Users\\Commands\\Delete\\DeleteUserCommandHandlerTests.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T10:42:11.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "..\\Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\Application\\Application.csproj",
+              "RelativeToolTip": "..\\Application\\Application.csproj",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-09-02T10:41:34.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateUserCommandHandlerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ApplicationUnitTests\\Users\\Commands\\Create\\CreateUserCommandHandlerTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\tests\\ApplicationUnitTests\\Users\\Commands\\Create\\CreateUserCommandHandlerTests.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ApplicationUnitTests\\Users\\Commands\\Create\\CreateUserCommandHandlerTests.cs",
+              "RelativeToolTip": "..\\..\\tests\\ApplicationUnitTests\\Users\\Commands\\Create\\CreateUserCommandHandlerTests.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAQwCgAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T10:40:24.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArchitctureTests.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ArchitectureTests\\ArchitctureTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\tests\\ArchitectureTests\\ArchitctureTests.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ArchitectureTests\\ArchitctureTests.cs",
+              "RelativeToolTip": "..\\..\\tests\\ArchitectureTests\\ArchitctureTests.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwCYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T10:38:29.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUnitTests.csproj",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj",
+              "RelativeDocumentMoniker": "..\\..\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj",
+              "RelativeToolTip": "..\\..\\tests\\ApplicationUnitTests\\ApplicationUnitTests.csproj",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABYAAABlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-09-02T10:37:55.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JwtProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "RelativeDocumentMoniker": "..\\..\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "RelativeToolTip": "..\\..\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAcwB0AAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T08:31:43.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Repositories\\Base\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\Infrastracture\\Repositories\\Base\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Repositories\\Base\\BaseRepository.cs",
+              "RelativeToolTip": "..\\..\\Infrastracture\\Repositories\\Base\\BaseRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-14T22:04:53.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAAAHEAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T12:50:10.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RefreshTokenSSOCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommand.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommand.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T10:06:46.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MfaProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\MfaProvider.cs",
+              "RelativeDocumentMoniker": "..\\..\\Infrastracture\\Authentication\\MfaProvider.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\MfaProvider.cs",
+              "RelativeToolTip": "..\\..\\Infrastracture\\Authentication\\MfaProvider.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-14T18:57:20.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Create\\CreateUserCommandHandler.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAA5wBMAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:28:19.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RefreshTokenSSOCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\RefreshTokenSSO\\RefreshTokenSSOCommandHandler.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAgwC8AAACHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T10:07:00.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Enum\\UserStatus.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Enum\\UserStatus.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Enum\\UserStatus.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Enum\\UserStatus.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T10:35:12.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Login\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginRequest.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Login\\LoginRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T11:00:31.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T11:11:53.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "..\\..\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "RelativeToolTip": "..\\..\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-14T18:57:19.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Errors.User.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Common\\Errors\\Errors.User.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Common\\Errors\\Errors.User.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Common\\Errors\\Errors.User.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Common\\Errors\\Errors.User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T21:54:52.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Errors.Authentication.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Common\\Errors\\Errors.Authentication.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Common\\Errors\\Errors.Authentication.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Common\\Errors\\Errors.Authentication.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Common\\Errors\\Errors.Authentication.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAACFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T21:54:50.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAwwCgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:51:17.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConstantErrors.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Constants\\ConstantErrors.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Constants\\ConstantErrors.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Constants\\ConstantErrors.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Constants\\ConstantErrors.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:42:29.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Domain.csproj",
+              "RelativeToolTip": "..\\..\\Domain\\Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-13T13:40:04.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Primitives\\ValueObject.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Primitives\\ValueObject.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Primitives\\ValueObject.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Primitives\\ValueObject.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:34:00.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Primitives\\Entity.cs",
+              "RelativeDocumentMoniker": "..\\..\\Domain\\Primitives\\Entity.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Domain\\Primitives\\Entity.cs",
+              "RelativeToolTip": "..\\..\\Domain\\Primitives\\Entity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:33:54.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RefreshTokenCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\RefreshToken\\RefreshTokenCommandHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:30:12.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OktaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\OktaResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\LoginSSO\\OktaResponse.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\OktaResponse.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\LoginSSO\\OktaResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:30:00.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginSSOCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommandHandler.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAowFMAAAB6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:59.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginSSOCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommand.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommand.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\LoginSSO\\LoginSSOCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:57.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginMfaCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginMfa\\LoginMfaCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\LoginMfa\\LoginMfaCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\LoginMfa\\LoginMfaCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\LoginMfa\\LoginMfaCommandHandler.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAQwDIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:42.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoginCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Login\\LoginCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Login\\LoginCommandHandler.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:22.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Login\\LoginCommand.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Login\\LoginCommand.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Login\\LoginCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:21.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeleteUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Delete\\DeleteUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Delete\\DeleteUserCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Delete\\DeleteUserCommandHandler.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Delete\\DeleteUserCommandHandler.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:05.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Delete\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Delete\\DeleteUserCommand.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Delete\\DeleteUserCommand.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Delete\\DeleteUserCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:29:03.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "RelativeToolTip": "..\\..\\Application\\Users\\Commands\\Create\\CreateUserCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:28:59.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ConstantsKeys.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Constants\\ConstantsKeys.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Constants\\ConstantsKeys.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Constants\\ConstantsKeys.cs",
+              "RelativeToolTip": "..\\..\\Application\\Constants\\ConstantsKeys.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:28:05.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtbearerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtbearerConfiguration.cs",
+              "RelativeDocumentMoniker": "OptionsSetup\\JwtbearerConfiguration.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtbearerConfiguration.cs",
+              "RelativeToolTip": "OptionsSetup\\JwtbearerConfiguration.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAA5wCsAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:19:59.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtConfiguration.cs",
+              "RelativeDocumentMoniker": "OptionsSetup\\JwtConfiguration.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtConfiguration.cs",
+              "RelativeToolTip": "OptionsSetup\\JwtConfiguration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:17:58.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MultiAuthenticationHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\MultiAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "OptionsSetup\\MultiAuthenticationHandler.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\MultiAuthenticationHandler.cs",
+              "RelativeToolTip": "OptionsSetup\\MultiAuthenticationHandler.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAgwBUAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T13:16:14.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConstantStrings.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\Constants\\ConstantStrings.cs",
+              "RelativeDocumentMoniker": "Constants\\ConstantStrings.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\src\\SpaceOptima_API_Manufactor\\Constants\\ConstantStrings.cs",
+              "RelativeToolTip": "Constants\\ConstantStrings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T12:50:54.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OktaProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\OktaProvider.cs",
+              "RelativeDocumentMoniker": "..\\..\\Infrastracture\\Authentication\\OktaProvider.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Infrastracture\\Authentication\\OktaProvider.cs",
+              "RelativeToolTip": "..\\..\\Infrastracture\\Authentication\\OktaProvider.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAAA8AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T12:42:01.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IOktaProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Abstractions\\IOktaProvider.cs",
+              "RelativeDocumentMoniker": "..\\..\\Application\\Abstractions\\IOktaProvider.cs",
+              "ToolTip": "C:\\Users\\Wicked\\Downloads\\SO_Work  SSO\\SO_Work\\Application\\Abstractions\\IOktaProvider.cs",
+              "RelativeToolTip": "..\\..\\Application\\Abstractions\\IOktaProvider.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T12:40:10.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
