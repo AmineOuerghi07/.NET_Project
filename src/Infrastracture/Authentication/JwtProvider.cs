@@ -12,7 +12,6 @@ using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Security.Cryptography;
-using System.Text;
 
 namespace Infrastracture.Authentication
 {
@@ -37,17 +36,30 @@ namespace Infrastracture.Authentication
                 new (ClaimTypes.Email,user.Email.Value),
                 new (ClaimTypes.Role,user.Status.Value.ToString())
             };
-            SecurityKey securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_jwtOptions.SecretKey));
-            SigningCredentials signinCred = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256Signature);
+            //SecurityKey securityKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_jwtOptions.SecretKey));
+            //SigningCredentials signinCred = new SigningCredentials(securityKey, SecurityAlgorithms.HmacSha256Signature);
+
+            RsaSecurityKey rsaSecurityKey = GetRsaKey();
+            SigningCredentials signingCred = new SigningCredentials(rsaSecurityKey, SecurityAlgorithms.RsaSha256);
+
             JwtSecurityToken securityToken = new JwtSecurityToken(
             claims: claims,
                 expires: DateTime.UtcNow.AddMinutes(5),
                 issuer: _jwtOptions.Issuer,
                 audience: _jwtOptions.Audience,
-                signingCredentials: signinCred);
+                signingCredentials: signingCred);
 
             string tokenString = new JwtSecurityTokenHandler().WriteToken(securityToken);
             return tokenString;
+        }
+
+        private RsaSecurityKey GetRsaKey()
+        {
+            RSA rsaKey = RSA.Create();
+            string xmlKey = File.ReadAllText(_jwtOptions.PrivateKeyPath);
+            rsaKey.FromXmlString(xmlKey);
+            RsaSecurityKey rsaSecurityKey = new RsaSecurityKey(rsaKey);
+            return rsaSecurityKey;
         }
 
         public string GenerateRefreshToken()
@@ -96,6 +108,7 @@ namespace Infrastracture.Authentication
 
         private ClaimsPrincipal? GetTokenPrincipal(string token)
         {
+            RsaSecurityKey rsaSecurityKey = GetRsaKey();
             TokenValidationParameters? validation = new TokenValidationParameters()
             {
                 ValidateActor = true,
@@ -106,7 +119,8 @@ namespace Infrastracture.Authentication
                 ValidateIssuerSigningKey = true,
                 ValidIssuer = _jwtOptions.Issuer,
                 ValidAudience = _jwtOptions.Audience,
-                IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_jwtOptions.SecretKey))
+                //IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_jwtOptions.SecretKey))
+                IssuerSigningKey = rsaSecurityKey
             };
 
             return new JwtSecurityTokenHandler().ValidateToken(token, validation, out _);

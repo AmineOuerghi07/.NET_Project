@@ -17,7 +17,7 @@ namespace Persistence.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "8.0.6")
+                .HasAnnotation("ProductVersion", "8.0.7")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -176,29 +176,21 @@ namespace Persistence.Migrations
                                 .HasForeignKey("UserId");
                         });
 
-                    b.Navigation("Email")
-                        .IsRequired();
+                    b.Navigation("Email");
 
-                    b.Navigation("MultiFactorAuthentifiacation")
-                        .IsRequired();
+                    b.Navigation("MultiFactorAuthentifiacation");
 
-                    b.Navigation("Password")
-                        .IsRequired();
+                    b.Navigation("Password");
 
-                    b.Navigation("RefreshToken")
-                        .IsRequired();
+                    b.Navigation("RefreshToken");
 
-                    b.Navigation("RefreshTokenExpiry")
-                        .IsRequired();
+                    b.Navigation("RefreshTokenExpiry");
 
-                    b.Navigation("Status")
-                        .IsRequired();
+                    b.Navigation("Status");
 
-                    b.Navigation("UserSecretTFA")
-                        .IsRequired();
+                    b.Navigation("UserSecretTFA");
 
-                    b.Navigation("Username")
-                        .IsRequired();
+                    b.Navigation("Username");
                 });
 #pragma warning restore 612, 618
         }

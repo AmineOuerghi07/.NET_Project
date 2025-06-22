@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 using SpaceOptima_API_Manufactor.Constants;
-using System.Text;
+using System.Security.Cryptography;
 
 namespace SpaceOptima_API_Manufactor.OptionsSetup
 {
@@ -24,6 +24,11 @@ namespace SpaceOptima_API_Manufactor.OptionsSetup
 
         public void Configure(string? name, JwtBearerOptions options)
         {
+            RSA rsaKey = RSA.Create();
+            string xmlKey = File.ReadAllText(_jwtOptions.PublicKeyPath);
+            rsaKey.FromXmlString(xmlKey);
+            RsaSecurityKey rsaSecurityKey = new RsaSecurityKey(rsaKey);
+
             options.TokenValidationParameters = new()
             {
                 ValidateIssuer = true,
@@ -33,7 +38,7 @@ namespace SpaceOptima_API_Manufactor.OptionsSetup
                 ClockSkew = TimeSpan.Zero,
                 ValidIssuer = _jwtOptions.Issuer,
                 ValidAudience = _jwtOptions.Audience,
-                IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_jwtOptions.SecretKey))
+                IssuerSigningKey = new RsaSecurityKey(rsaKey)
             };
             options.Events = new JwtBearerEvents
             {
@@ -46,5 +51,6 @@ namespace SpaceOptima_API_Manufactor.OptionsSetup
                 }
             };
         }
+
     }
 }
