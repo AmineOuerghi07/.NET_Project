@@ -18,7 +18,7 @@ using SpaceOptima_API_Manufactor.DTOs;
 
 namespace SpaceOptima_API_Manufactor.Controllers
 {
-    [Route("api/Users")]
+    [Route("api/users")]
     public class UsersController(ISender sender, IMapper mapper) : ApiController
     {
 
@@ -77,7 +77,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
 
         }
 
-        [HttpPost("UserLogin")]
+        [HttpPost("userLogin")]
         [ProducesResponseType(typeof(LoginResponse), 200)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         public async Task<IActionResult> LoginUser(LoginRequest request, CancellationToken cancellationToken)
@@ -88,7 +88,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
                 result => Ok(result),
                 errors => Problem(errors));
         }
-        [HttpPost("RefershToken")]
+        [HttpPost("refershToken")]
         [ProducesResponseType(typeof(LoginResponse), 200)]
         [ProducesResponseType(typeof(ProblemDetails), 400)]
         public async Task<IActionResult> GenerateJWTFromRefershToken(RefreshTokenCommand request, CancellationToken cancellationToken)
@@ -100,7 +100,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
                 errors => Problem(errors));
 
         }
-        [HttpPost("GenerateQrCodeUri")]
+        [HttpPost("generateQrCodeUri")]
         [Authorize]
         [ProducesResponseType(typeof(string), 200)]
         [ProducesResponseType(typeof(ProblemDetails), 400)]
@@ -113,7 +113,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
                 errors => Problem(errors));
 
         }
-        [HttpPost("LoginMfa")]
+        [HttpPost("loginMfa")]
         [ProducesResponseType(typeof(LoginResponse), 200)]
         [ProducesResponseType(typeof(ProblemDetails), 400)]
         public async Task<IActionResult> LoginMfa(LoginMfaCommand request, CancellationToken cancellationToken)
@@ -126,7 +126,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
 
         }
 
-        [HttpPost("LoginSSO")]
+        [HttpPost("loginSSO")]
         [AllowAnonymous]
         public async Task<IActionResult> LoginSSO(LoginSSOCommand request, CancellationToken cancellationToken)
         {
@@ -137,7 +137,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
                 errors => Problem(errors));
 
         }
-        [HttpPost("RefreshAccessSSO")]
+        [HttpPost("refreshAccessSSO")]
         [Authorize]
         public async Task<IActionResult> RefreshAccessSSO(RefreshTokenSSOCommand request, CancellationToken cancellationToken)
         {

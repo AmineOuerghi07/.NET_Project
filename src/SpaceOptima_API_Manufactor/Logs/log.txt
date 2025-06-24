@@ -6467,3 +6467,99 @@ Error Number:-1,State:0,Class:20
 2025-06-22 18:45:47.044 +01:00 [INF] HTTP POST /api/Users/UserLogin responded 200 in 3012.7490 ms
 2025-06-22 18:45:52.460 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
 2025-06-22 18:45:53.036 +01:00 [INF] HTTP POST /api/Users/UserLogin responded 400 in 578.3861 ms
+2025-06-22 18:51:36.828 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-22 18:51:37.161 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-22 18:51:42.287 +01:00 [INF] HTTP POST /api/Users/UserLogin responded 200 in 5466.4561 ms
+2025-06-22 18:52:06.408 +01:00 [INF] HTTP GET /api/Users responded 200 in 2676.0844 ms
+2025-06-23 18:17:24.521 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-23 18:17:27.603 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:17:33.749 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 9238.3451 ms
+2025-06-23 18:20:08.476 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:20:08.991 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 518.4559 ms
+2025-06-23 18:20:47.333 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:20:47.548 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 215.3278 ms
+2025-06-23 18:43:48.540 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:43:51.184 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 2644.0518 ms
+2025-06-23 18:46:15.130 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:46:15.393 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 263.4023 ms
+2025-06-23 18:49:04.370 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:49:04.624 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 254.0812 ms
+2025-06-23 18:55:14.409 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:55:14.659 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 250.1385 ms
+2025-06-23 18:56:26.238 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:56:27.990 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 1751.8228 ms
+2025-06-23 18:59:52.302 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 18:59:52.495 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 192.4308 ms
+2025-06-23 19:01:35.342 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 19:01:35.547 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 205.6823 ms
+2025-06-23 19:03:56.081 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 19:03:56.304 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 223.3707 ms
+2025-06-23 19:05:33.352 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 19:05:33.542 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 190.5550 ms
+2025-06-23 19:05:54.618 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-23 19:05:54.801 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 182.9238 ms
+2025-06-24 11:44:59.020 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-24 11:45:01.413 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:45:08.257 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 9245.7094 ms
+2025-06-24 11:45:19.045 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:45:19.326 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 284.1542 ms
+2025-06-24 11:45:26.467 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:45:26.816 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 350.2055 ms
+2025-06-24 11:45:31.744 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:45:31.915 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 171.5120 ms
+2025-06-24 11:45:37.734 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:45:37.928 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 194.8821 ms
+2025-06-24 11:45:45.905 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:45:46.085 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 181.0483 ms
+2025-06-24 11:46:15.826 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:46:16.011 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 184.6236 ms
+2025-06-24 11:46:53.640 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:46:53.802 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 162.2502 ms
+2025-06-24 11:48:09.280 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:48:09.443 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 163.0019 ms
+2025-06-24 11:48:15.342 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:48:15.544 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 202.4089 ms
+2025-06-24 11:48:21.723 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:48:21.883 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 160.3252 ms
+2025-06-24 11:48:28.027 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:48:28.209 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 182.1959 ms
+2025-06-24 11:48:34.341 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 11:48:34.528 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 187.0850 ms
+2025-06-24 12:05:12.448 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:05:12.631 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 183.4180 ms
+2025-06-24 12:07:24.462 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:07:26.781 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 2319.0407 ms
+2025-06-24 12:07:34.495 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:07:34.679 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 184.6282 ms
+2025-06-24 12:07:40.736 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:07:40.954 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 217.5624 ms
+2025-06-24 12:10:10.755 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:10:10.981 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 226.0474 ms
+2025-06-24 12:11:08.282 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:11:08.443 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 161.8790 ms
+2025-06-24 12:13:07.700 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:13:07.884 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 183.9438 ms
+2025-06-24 12:13:12.368 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:13:12.565 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 197.3575 ms
+2025-06-24 12:13:17.461 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:13:17.645 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 183.6172 ms
+2025-06-24 12:13:23.236 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:13:23.394 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 157.4634 ms
+2025-06-24 12:14:49.179 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-24 12:14:49.342 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:14:52.125 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 2949.3392 ms
+2025-06-24 12:15:55.137 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:15:55.608 +01:00 [INF] HTTP POST /api/users/userLogin responded 400 in 473.5502 ms
+2025-06-24 12:15:58.716 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:15:58.918 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 202.1599 ms
+2025-06-24 12:16:05.011 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:16:05.166 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 155.7845 ms
+2025-06-24 12:27:25.173 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-24 12:27:25.418 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:27:30.865 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 5697.2751 ms
+2025-06-24 12:35:33.763 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-24 12:35:33.837 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:35:36.316 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 2556.6037 ms
+2025-06-24 12:38:18.502 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-24 12:38:18.584 +01:00 [INF] MultiScheme was not authenticated. Failure message: Authentication failed for both schemes.
+2025-06-24 12:38:22.615 +01:00 [INF] HTTP POST /api/users/userLogin responded 200 in 4115.0596 ms

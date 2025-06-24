@@ -3,15 +3,34 @@
   "WorkspaceRootPath": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\constants\\constantstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:constants\\constantstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C453AEB4-7FC5-4AD3-AECF-5D9A708CB867}|..\\Infrastracture\\Infrastracture.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\infrastracture\\authentication\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\optionssetup\\jwtbearerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:optionssetup\\jwtbearerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C453AEB4-7FC5-4AD3-AECF-5D9A708CB867}|..\\Infrastracture\\Infrastracture.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\infrastracture\\authentication\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\common\\errors\\spaceoptimaerrordetailsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -20,10 +39,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\optionssetup\\jwtconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:optionssetup\\jwtconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\controllers\\errorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,16 +50,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{B23D8824-553A-4083-B1E6-1654943A80A6}|..\\Persistence\\Persistence.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Persistence\\Migrations\\20250622173749_initialMig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C453AEB4-7FC5-4AD3-AECF-5D9A708CB867}|..\\Infrastracture\\Infrastracture.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\infrastracture\\authentication\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\optionssetup\\multiauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,10 +66,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\common\\mapping\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:common\\mapping\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\spaceoptima_api_manufactor\\constants\\constantstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9865489E-7E60-4574-832B-DA525AE322F5}|SpaceOptima_API_Manufactor.csproj|solutionrelative:constants\\constantstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FA5E3FE5-EF73-425C-BCE6-27A9EAC3E44A}|..\\Application\\Application.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\application\\abstractions\\ijwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -84,6 +85,9 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{FA5E3FE5-EF73-425C-BCE6-27A9EAC3E44A}|..\\Application\\Application.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\application\\application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B23D8824-553A-4083-B1E6-1654943A80A6}|..\\Persistence\\Persistence.csproj|d:\\dev\\so_backend\\so_backendmanufactor\\src\\persistence\\migrations\\20250622173749_initialmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -93,7 +97,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 185,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -101,46 +105,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "JwtOptions.cs",
-              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtOptions.cs",
-              "RelativeDocumentMoniker": "..\\Infrastracture\\Authentication\\JwtOptions.cs",
-              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtOptions.cs",
-              "RelativeToolTip": "..\\Infrastracture\\Authentication\\JwtOptions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-21T14:15:15.677Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAABcAAAAAAAAAAAAAABwAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-06-22T16:28:57.209Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "UsersController.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
               "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Controllers\\UsersController.cs",
               "RelativeToolTip": "Controllers\\UsersController.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAcwEAAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAIA1wFAAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-22T14:51:13.283Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "JwtConfiguration.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtConfiguration.cs",
               "RelativeDocumentMoniker": "OptionsSetup\\JwtConfiguration.cs",
@@ -148,25 +126,23 @@
               "RelativeToolTip": "OptionsSetup\\JwtConfiguration.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAuwAsAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:29:54.25Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T16:29:54.25Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "JwtbearerConfiguration.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtbearerConfiguration.cs",
               "RelativeDocumentMoniker": "OptionsSetup\\JwtbearerConfiguration.cs",
               "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\JwtbearerConfiguration.cs",
               "RelativeToolTip": "OptionsSetup\\JwtbearerConfiguration.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:30:00.328Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T16:30:00.328Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "SpaceOptimaErrorDetailsFactory.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Common\\Errors\\SpaceOptimaErrorDetailsFactory.cs",
               "RelativeDocumentMoniker": "Common\\Errors\\SpaceOptimaErrorDetailsFactory.cs",
@@ -174,12 +150,85 @@
               "RelativeToolTip": "Common\\Errors\\SpaceOptimaErrorDetailsFactory.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:37:41.698Z",
+              "WhenOpened": "2025-06-22T16:37:41.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtProvider.cs",
+              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "RelativeDocumentMoniker": "..\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "RelativeToolTip": "..\\Infrastracture\\Authentication\\JwtProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T14:15:20.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAJEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T16:30:31.6Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
+              "Title": "ConstantStrings.cs",
+              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Constants\\ConstantStrings.cs",
+              "RelativeDocumentMoniker": "Constants\\ConstantStrings.cs",
+              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Constants\\ConstantStrings.cs",
+              "RelativeToolTip": "Constants\\ConstantStrings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T16:32:23.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAABwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-22T16:28:57.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-23T17:13:17.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "..\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "RelativeToolTip": "..\\Infrastracture\\Authentication\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T14:15:15.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Persistence\\Context\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "..\\Persistence\\Context\\ApplicationDbContext.cs",
@@ -187,12 +236,11 @@
               "RelativeToolTip": "..\\Persistence\\Context\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T17:34:15.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T17:34:15.9Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 23,
               "Title": "20250622173749_initialMig.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Persistence\\Migrations\\20250622173749_initialMig.cs",
               "RelativeDocumentMoniker": "..\\Persistence\\Migrations\\20250622173749_initialMig.cs",
@@ -200,12 +248,11 @@
               "RelativeToolTip": "..\\Persistence\\Migrations\\20250622173749_initialMig.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T17:37:49.912Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T17:37:49.912Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "ApiController.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Controllers\\ApiController.cs",
               "RelativeDocumentMoniker": "Controllers\\ApiController.cs",
@@ -213,12 +260,11 @@
               "RelativeToolTip": "Controllers\\ApiController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T17:40:22.456Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T17:40:22.456Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "ErrorsController.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Controllers\\ErrorsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ErrorsController.cs",
@@ -226,25 +272,11 @@
               "RelativeToolTip": "Controllers\\ErrorsController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T17:40:24.935Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T17:40:24.935Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "JwtProvider.cs",
-              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtProvider.cs",
-              "RelativeDocumentMoniker": "..\\Infrastracture\\Authentication\\JwtProvider.cs",
-              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\Infrastracture\\Authentication\\JwtProvider.cs",
-              "RelativeToolTip": "..\\Infrastracture\\Authentication\\JwtProvider.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAH0AAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-21T14:15:20.272Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "MultiAuthenticationHandler.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\OptionsSetup\\MultiAuthenticationHandler.cs",
               "RelativeDocumentMoniker": "OptionsSetup\\MultiAuthenticationHandler.cs",
@@ -252,25 +284,11 @@
               "RelativeToolTip": "OptionsSetup\\MultiAuthenticationHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:33:25.333Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T16:33:25.333Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAAAFIAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:30:31.6Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "HttpContextItemKeys.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Common\\Http\\HttpContextItemKeys.cs",
               "RelativeDocumentMoniker": "Common\\Http\\HttpContextItemKeys.cs",
@@ -278,12 +296,11 @@
               "RelativeToolTip": "Common\\Http\\HttpContextItemKeys.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:37:37.754Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T16:37:37.754Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "UserMappingConfig.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Common\\Mapping\\UserMappingConfig.cs",
               "RelativeDocumentMoniker": "Common\\Mapping\\UserMappingConfig.cs",
@@ -291,12 +308,11 @@
               "RelativeToolTip": "Common\\Mapping\\UserMappingConfig.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:37:29.582Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T16:37:29.582Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Common\\Mapping\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "Common\\Mapping\\DependencyInjection.cs",
@@ -304,21 +320,7 @@
               "RelativeToolTip": "Common\\Mapping\\DependencyInjection.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:37:20.174Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ConstantStrings.cs",
-              "DocumentMoniker": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Constants\\ConstantStrings.cs",
-              "RelativeDocumentMoniker": "Constants\\ConstantStrings.cs",
-              "ToolTip": "D:\\DEV\\SO_Backend\\SO_BackendManufactor\\src\\SpaceOptima_API_Manufactor\\Constants\\ConstantStrings.cs",
-              "RelativeToolTip": "Constants\\ConstantStrings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-22T16:32:23.235Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-22T16:37:20.174Z"
             },
             {
               "$type": "Document",

@@ -22,6 +22,7 @@ WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllers();
 
+// Database Setup
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 options.UseSqlServer(builder.Configuration.GetConnectionString(ConstantStrings.Connection)));
 
@@ -30,7 +31,7 @@ builder.Services.AddAppilication().
                  AddInfrastracture();
 
 
-
+// Services Setup
 builder.Services.AddTransient<IUnitOfWork, UnitOfWork>();
 builder.Host.UseSerilog((context, configuration) =>
 configuration.ReadFrom.Configuration(context.Configuration));
@@ -43,6 +44,9 @@ builder.Services.AddSingleton<ProblemDetailsFactory, SpaceOptimaProblemDefaultFa
 builder.Services.AddSingleton<IOktaProvider, OktaProvider>();
 
 builder.Services.AddDataProtection();
+
+
+// Swagger Setup
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(swagger =>
@@ -79,14 +83,29 @@ builder.Services.AddSwaggerGen(swagger =>
                     }
                 });
 });
+
+
+// Cors Setup
+
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy(ConstantStrings.CorsPolicy,
+        builder => builder.AllowAnyOrigin()
+                          .AllowAnyMethod()
+                          .AllowAnyHeader()
+                          .WithExposedHeaders()
+                          .SetPreflightMaxAge(TimeSpan.FromSeconds(1800)));
+});
+
+
+// Okta Setup
 builder.Services.Configure<OktaOptions>(builder.Configuration.GetSection(ConstantStrings.OktaBearer));
 builder.Services.ConfigureOptions<JwtConfiguration>();
 builder.Services.ConfigureOptions<JwtbearerConfiguration>();
 
 
 
-
-
+// MultiAuth Setup
 OktaOptions? oktaSettings = builder.Configuration.GetSection(ConstantStrings.OktaBearer).Get<OktaOptions>();
 builder.Services.AddAuthentication(options =>
 {
@@ -123,6 +142,8 @@ app.UseDeveloperExceptionPage();
 app.UseExceptionHandler(ConstantStrings.ExceptionHandler);
 app.UseSerilogRequestLogging();
 app.UseHttpsRedirection();
+
+app.UseCors(ConstantStrings.CorsPolicy);
 
 app.UseAuthentication();
 app.UseAuthorization();

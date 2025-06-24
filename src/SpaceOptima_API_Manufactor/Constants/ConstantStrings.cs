@@ -16,6 +16,8 @@
         public const string ExceptionHandler = "/error";
         public const string Authentication_failed = "Authentication failed for both schemes.";
         public const string Response_contentType_text_plain = "text/plain";
+        public const string CorsPolicy = "CorsPolicy";
+
 
     }
 }
