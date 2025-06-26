@@ -2,7 +2,6 @@
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
-using SpaceOptima_API_Manufactor.Constants;
 using System.Security.Cryptography;
 
 namespace SpaceOptima_API_Manufactor.OptionsSetup
@@ -40,16 +39,19 @@ namespace SpaceOptima_API_Manufactor.OptionsSetup
                 ValidAudience = _jwtOptions.Audience,
                 IssuerSigningKey = new RsaSecurityKey(rsaKey)
             };
-            options.Events = new JwtBearerEvents
-            {
-                OnAuthenticationFailed = context =>
-                {
-                    context.NoResult();
-                    context.Response.StatusCode = 401;
-                    context.Response.ContentType = ConstantStrings.Response_contentType_text_plain;
-                    return context.Response.WriteAsync(context.Exception.ToString());
-                }
-            };
+
+            // This Code is making the server crash because the middleware is already sending the right status code !!!!!
+
+            //options.Events = new JwtBearerEvents
+            //{
+            //    OnAuthenticationFailed = context =>
+            //    {
+            //        context.NoResult();
+            //        context.Response.StatusCode = 401;
+            //        context.Response.ContentType = ConstantStrings.Response_contentType_text_plain;
+            //        return context.Response.WriteAsync(context.Exception.ToString());
+            //    }
+            //};
         }
 
     }

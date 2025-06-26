@@ -76,8 +76,8 @@ namespace SpaceOptima_API_Manufactor.Controllers
                 errors => Problem(errors));
 
         }
-
-        [HttpPost("userLogin")]
+        [AllowAnonymous]
+        [HttpPost("login")]
         [ProducesResponseType(typeof(LoginResponse), 200)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status400BadRequest)]
         public async Task<IActionResult> LoginUser(LoginRequest request, CancellationToken cancellationToken)
@@ -150,7 +150,7 @@ namespace SpaceOptima_API_Manufactor.Controllers
         }
         private static UserDTO UserMappingDTO(User user)
         {
-            return new UserDTO(user.Id, user.Username.Value, user.Email.Value, user.RefreshToken.Value, user.Password.Value, user.RefreshTokenExpiry.Value, user.Status.Value, user.UserSecretTFA.Value, user.MultiFactorAuthentifiacation.IsEnabled);
+            return new UserDTO(user.Username.Value, user.Email.Value, user.Status.Value, user.MultiFactorAuthentifiacation.IsEnabled);
         }
 
     }

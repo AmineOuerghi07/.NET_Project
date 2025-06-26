@@ -3,7 +3,8 @@ using Application.Abstractions;
 using Domain.Repositories;
 using Infrastracture;
 using Infrastracture.Authentication;
-using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc.Infrastructure;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
@@ -100,6 +101,8 @@ builder.Services.AddCors(options =>
 
 // Okta Setup
 builder.Services.Configure<OktaOptions>(builder.Configuration.GetSection(ConstantStrings.OktaBearer));
+
+// JWT Setup
 builder.Services.ConfigureOptions<JwtConfiguration>();
 builder.Services.ConfigureOptions<JwtbearerConfiguration>();
 
@@ -107,21 +110,26 @@ builder.Services.ConfigureOptions<JwtbearerConfiguration>();
 
 // MultiAuth Setup
 OktaOptions? oktaSettings = builder.Configuration.GetSection(ConstantStrings.OktaBearer).Get<OktaOptions>();
-builder.Services.AddAuthentication(options =>
-{
-    options.DefaultAuthenticateScheme = ConstantStrings.DefaultScheme;
-    options.DefaultChallengeScheme = ConstantStrings.DefaultScheme;
-})
-      .AddJwtBearer(ConstantStrings.JWTBearer).
-      AddOktaWebApi(ConstantStrings.OktaBearer, new OktaWebApiOptions
-      {
-          OktaDomain = oktaSettings.OktaDomain,
 
-          AuthorizationServerId = oktaSettings.AuthorizationServerId,
-          Audience = oktaSettings.Audience
-      });
-builder.Services.AddAuthentication(ConstantStrings.DefaultScheme)
-          .AddScheme<AuthenticationSchemeOptions, MultiAuthenticationHandler>(ConstantStrings.DefaultScheme, null);
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(ConstantStrings.JwtScheme).
+     AddOktaWebApi(ConstantStrings.OktaBearer, new OktaWebApiOptions
+     {
+         OktaDomain = oktaSettings.OktaDomain,
+
+         AuthorizationServerId = oktaSettings.AuthorizationServerId,
+         Audience = oktaSettings.Audience,
+     });
+
+
+builder.Services.AddAuthorization(options =>
+{
+    AuthorizationPolicy defaultPolicy = new AuthorizationPolicyBuilder(ConstantStrings.JwtScheme, ConstantStrings.OktaBearer).RequireAuthenticatedUser().Build();
+
+    options.DefaultPolicy = defaultPolicy;
+});
+
+
 
 
 
@@ -135,9 +143,10 @@ if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
+    app.UseDeveloperExceptionPage();
+
 }
 
-app.UseDeveloperExceptionPage();
 
 app.UseExceptionHandler(ConstantStrings.ExceptionHandler);
 app.UseSerilogRequestLogging();

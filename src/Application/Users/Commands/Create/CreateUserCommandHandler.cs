@@ -29,13 +29,13 @@ namespace Application.Users.Commands.Create
                 return Errors.User.DuplicateEmail;
             }
             Result<Username> usernameResult = Username.Create(request.Username);
-            Result<Status> statusResult = Status.Create(request.Status);
+            Result<Status> statusResult = Status.Create(Domain.Enum.UserStatus.User);
             Result<Domain.ValueObjects.RefreshToken> refreshTokenResult = Domain.ValueObjects.RefreshToken.Create(_jwtProvider.GenerateRefreshToken());
             Result<RefreshTokenExpiry> refreshTokenExpiryResult = RefreshTokenExpiry.Create(DateTime.UtcNow.AddDays(1));
             Result<Password> passwordResult = Password.Create(request.Password);
             Result<Email> emailResult = Email.Create(request.Email);
             Result<UserSecretTFA> userSecretTFAResult = UserSecretTFA.Create(_jwtProvider.GenerateRefreshToken());
-            Result<MultiFactorAuthentifiacation> multiFactorAuthentificationResult = MultiFactorAuthentifiacation.Create(request.MultiFactorAuthentifiacation);
+            Result<MultiFactorAuthentifiacation> multiFactorAuthentificationResult = MultiFactorAuthentifiacation.Create(false);
 
             Result passwordVerif = passwordResult.ToResult();
             Result emailVerif = emailResult.ToResult();

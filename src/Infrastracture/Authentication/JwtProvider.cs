@@ -44,7 +44,7 @@ namespace Infrastracture.Authentication
 
             JwtSecurityToken securityToken = new JwtSecurityToken(
             claims: claims,
-                expires: DateTime.UtcNow.AddMinutes(5),
+                expires: DateTime.UtcNow.AddMinutes(30),
                 issuer: _jwtOptions.Issuer,
                 audience: _jwtOptions.Audience,
                 signingCredentials: signingCred);
