@@ -1,6 +1,4 @@
-﻿
-
-using FluentResults;
+﻿using ErrorOr;
 using MediatR;
 
 namespace Application.Abstractions.Messaging
@@ -11,8 +9,8 @@ namespace Application.Abstractions.Messaging
          the commande and querys 
      */
 
-    public interface IQueryHandler<TQuery, TResponse>:IRequestHandler<TQuery,TResponse> where TQuery : IQuery<TResponse>
+    public interface IQueryHandler<TQuery, TResponse> : IRequestHandler<TQuery, ErrorOr<TResponse>> where TQuery : IQuery<TResponse>
     {
-       /* Task<Result<TResponse>> Handle(TQuery query, CancellationToken cancellationToken);*/
+        /* Task<Result<TResponse>> Handle(TQuery query, CancellationToken cancellationToken);*/
     }
 }

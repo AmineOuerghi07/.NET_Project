@@ -27,7 +27,14 @@
         public const string UserEnableMfaErrorDescription = "Key cannot be generated";
 
 
+        public const string UserDeviceInvalidTokenCode = "UserDevice.ExpiredToken";
 
+        public const string UserDeviceInvalidTokenDescription = "FCM Token is expired";
+
+
+        public const string UserDeviceNoTokensFoundCode = "UserDevice.NoTokensFound";
+
+        public const string UserDeviceNoTokensFoundDescription = "User has no tokens for notifications";
 
 
 

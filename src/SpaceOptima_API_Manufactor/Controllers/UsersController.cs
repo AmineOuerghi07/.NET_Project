@@ -67,10 +67,10 @@ namespace SpaceOptima_API_Manufactor.Controllers
         [ProducesResponseType(typeof(UserDTO), 200)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status401Unauthorized)]
-        public async Task<IActionResult> GetUserByID(FindUserByIdQuery qurey, CancellationToken cancellationToken)
+        public async Task<IActionResult> GetUserByID(FindUserByIdQuery query, CancellationToken cancellationToken)
         {
 
-            ErrorOr.ErrorOr<User> result = await Sender.Send(qurey, cancellationToken);
+            ErrorOr.ErrorOr<User> result = await Sender.Send(query, cancellationToken);
             return result.Match(
                 result => Ok(UserMappingDTO(result)),
                 errors => Problem(errors));

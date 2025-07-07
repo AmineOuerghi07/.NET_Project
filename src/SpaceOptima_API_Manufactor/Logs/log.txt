@@ -10553,3 +10553,303 @@ System.InvalidOperationException: StatusCode cannot be set because the response 
 2025-06-26 14:13:26.209 +01:00 [INF] HTTP GET /api/users responded 401 in 1830.4956 ms
 2025-06-26 14:14:25.136 +01:00 [WRN] Failed to determine the https port for redirect.
 2025-06-26 14:14:27.637 +01:00 [INF] HTTP GET /api/users responded 401 in 2508.3133 ms
+2025-06-26 14:27:52.506 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-26 14:27:57.576 +01:00 [INF] HTTP POST /api/users/login responded 200 in 5080.7076 ms
+2025-06-26 14:28:23.734 +01:00 [INF] HTTP OPTIONS /api/users responded 204 in 4.7735 ms
+2025-06-26 14:28:26.337 +01:00 [INF] HTTP GET /api/users responded 200 in 2594.9947 ms
+2025-06-26 14:28:32.969 +01:00 [INF] HTTP GET /api/users responded 401 in 15.7315 ms
+2025-06-26 14:28:32.980 +01:00 [INF] HTTP GET /api/users responded 401 in 3.1967 ms
+2025-06-26 14:28:32.985 +01:00 [INF] HTTP GET /api/users responded 401 in 1.0830 ms
+2025-06-26 14:29:18.119 +01:00 [INF] HTTP GET /api/users responded 401 in 2.0983 ms
+2025-06-26 14:29:26.443 +01:00 [INF] HTTP GET /api/users responded 401 in 12.0397 ms
+2025-06-26 14:29:26.543 +01:00 [INF] HTTP GET /api/users responded 401 in 7.9265 ms
+2025-06-26 14:29:26.590 +01:00 [INF] HTTP GET /api/users responded 401 in 1.5796 ms
+2025-06-26 14:35:24.818 +01:00 [INF] HTTP POST /api/users/login responded 200 in 479.7316 ms
+2025-06-26 14:37:24.095 +01:00 [INF] HTTP GET /api/users responded 401 in 1280.0328 ms
+2025-06-26 14:37:24.095 +01:00 [INF] HTTP GET /api/users responded 401 in 1275.4669 ms
+2025-06-26 14:39:11.340 +01:00 [INF] HTTP GET /api/users responded 401 in 1.3274 ms
+2025-06-26 14:39:22.387 +01:00 [INF] HTTP POST /api/users/refreshToken responded 404 in 0.3847 ms
+2025-06-26 14:40:42.467 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-26 14:40:44.751 +01:00 [INF] HTTP GET /api/users responded 401 in 2289.8487 ms
+2025-06-26 14:41:04.526 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 3886.7404 ms
+2025-06-26 14:43:44.731 +01:00 [INF] HTTP GET /api/users responded 401 in 7.1863 ms
+2025-06-26 14:43:55.186 +01:00 [INF] HTTP POST /api/users/refreshToken responded 204 in 113.1985 ms
+2025-06-26 14:45:00.723 +01:00 [INF] HTTP POST /api/users/login responded 200 in 1125.9931 ms
+2025-06-26 14:45:06.498 +01:00 [INF] HTTP GET /api/users responded 200 in 63.8243 ms
+2025-06-26 14:45:06.501 +01:00 [INF] HTTP GET /api/users responded 200 in 67.7842 ms
+2025-06-26 14:46:25.724 +01:00 [INF] HTTP GET /api/users responded 401 in 1058.4899 ms
+2025-06-26 14:46:44.397 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 55.2323 ms
+2025-06-26 14:47:05.482 +01:00 [INF] HTTP GET /api/users responded 401 in 0.8733 ms
+2025-06-26 14:54:26.318 +01:00 [INF] HTTP POST /api/users/login responded 400 in 274.3724 ms
+2025-06-26 14:54:44.983 +01:00 [INF] HTTP POST /api/users/login responded 200 in 161.4250 ms
+2025-06-26 14:56:43.631 +01:00 [INF] HTTP GET /api/users responded 401 in 1280.8033 ms
+2025-06-26 14:56:43.631 +01:00 [INF] HTTP GET /api/users responded 401 in 1279.9374 ms
+2025-06-26 14:56:59.513 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 60.2943 ms
+2025-06-26 14:56:59.518 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 64.0041 ms
+2025-06-26 14:57:22.697 +01:00 [INF] HTTP GET /api/users responded 401 in 0.9571 ms
+2025-06-26 14:57:29.910 +01:00 [INF] HTTP GET /api/users responded 401 in 2.1415 ms
+2025-06-26 14:57:36.933 +01:00 [INF] HTTP GET /api/users responded 401 in 0.9163 ms
+2025-06-26 14:57:38.983 +01:00 [INF] HTTP GET /api/users responded 401 in 26.0724 ms
+2025-06-26 14:57:43.674 +01:00 [INF] HTTP POST /api/users/refreshToken responded 204 in 10.2312 ms
+2025-06-26 14:58:01.531 +01:00 [INF] HTTP POST /api/users/refreshToken responded 204 in 15.4135 ms
+2025-06-26 14:58:17.493 +01:00 [INF] HTTP GET /api/users responded 401 in 1.0786 ms
+2025-06-26 14:58:18.810 +01:00 [INF] HTTP POST /api/users/refreshToken responded 204 in 11.4104 ms
+2025-06-26 14:58:18.876 +01:00 [INF] HTTP GET /api/users responded 401 in 0.9628 ms
+2025-06-26 14:58:19.664 +01:00 [INF] HTTP POST /api/users/refreshToken responded 204 in 5.8156 ms
+2025-06-26 14:58:36.914 +01:00 [INF] HTTP POST /api/users/login responded 200 in 178.2229 ms
+2025-06-26 14:58:45.613 +01:00 [INF] HTTP GET /api/users responded 200 in 42.4626 ms
+2025-06-26 14:58:45.614 +01:00 [INF] HTTP GET /api/users responded 200 in 41.4680 ms
+2025-06-26 14:59:25.388 +01:00 [INF] HTTP GET /api/users responded 401 in 3.8614 ms
+2025-06-26 14:59:28.336 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 17.7248 ms
+2025-06-26 14:59:28.388 +01:00 [INF] HTTP GET /api/users responded 401 in 1.3527 ms
+2025-06-26 14:59:28.417 +01:00 [INF] HTTP GET /api/users responded 200 in 4.2556 ms
+2025-06-26 15:08:27.986 +01:00 [INF] HTTP GET /api/users responded 401 in 1303.7360 ms
+2025-06-26 15:08:29.951 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 35.8744 ms
+2025-06-26 15:08:30.021 +01:00 [INF] HTTP GET /api/users responded 401 in 0.9675 ms
+2025-06-26 15:08:30.050 +01:00 [INF] HTTP GET /api/users responded 200 in 3.2479 ms
+2025-06-26 15:44:07.688 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-26 15:44:18.078 +01:00 [INF] HTTP POST /api/users/login responded 200 in 10400.7293 ms
+2025-06-26 15:44:30.689 +01:00 [INF] HTTP GET /api/users responded 200 in 3123.2626 ms
+2025-06-26 15:45:22.935 +01:00 [INF] HTTP GET /api/users responded 401 in 21.1686 ms
+2025-06-26 15:45:32.350 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 355.0582 ms
+2025-06-26 15:45:45.816 +01:00 [INF] HTTP GET /api/users responded 401 in 4.2666 ms
+2025-06-26 15:46:35.527 +01:00 [INF] HTTP GET /api/users responded 401 in 1.5747 ms
+2025-06-26 17:46:26.481 +01:00 [INF] HTTP POST /api/users/login responded 200 in 3076.2889 ms
+2025-06-26 17:46:29.523 +01:00 [INF] HTTP OPTIONS /api/users responded 204 in 8.1797 ms
+2025-06-26 17:46:37.454 +01:00 [INF] HTTP GET /api/users responded 200 in 7919.8768 ms
+2025-06-26 17:46:53.204 +01:00 [INF] HTTP GET /api/users responded 200 in 1089.4112 ms
+2025-06-26 17:47:00.292 +01:00 [INF] HTTP GET /api/users responded 401 in 6.4224 ms
+2025-06-26 17:47:00.455 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 69.7035 ms
+2025-06-26 17:47:00.478 +01:00 [INF] HTTP GET /api/users responded 401 in 1.3113 ms
+2025-06-26 17:47:00.499 +01:00 [INF] HTTP GET /api/users responded 200 in 3.8930 ms
+2025-06-28 13:28:51.039 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-28 13:28:57.149 +01:00 [INF] HTTP POST /api/users/ responded 200 in 6396.7872 ms
+2025-06-28 13:29:10.517 +01:00 [INF] HTTP POST /api/users/login responded 200 in 2066.0521 ms
+2025-06-28 13:46:01.993 +01:00 [INF] HTTP POST /api/users/login responded 200 in 335.4610 ms
+2025-06-28 13:47:00.501 +01:00 [INF] HTTP GET /api/users responded 401 in 4586.6097 ms
+2025-06-28 13:47:00.729 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 208.8968 ms
+2025-06-28 13:47:00.773 +01:00 [INF] HTTP GET /api/users responded 401 in 4.8976 ms
+2025-06-28 13:47:00.838 +01:00 [INF] HTTP GET /api/users responded 200 in 31.5963 ms
+2025-06-28 13:54:29.986 +01:00 [INF] HTTP POST /api/users/login responded 200 in 204.9362 ms
+2025-06-28 13:54:34.664 +01:00 [INF] HTTP GET /api/users responded 200 in 1185.6072 ms
+2025-06-28 13:55:04.912 +01:00 [INF] HTTP GET /api/users responded 401 in 0.8338 ms
+2025-06-28 13:55:04.985 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 21.4300 ms
+2025-06-28 13:55:05.122 +01:00 [INF] HTTP GET /api/users responded 401 in 1.1141 ms
+2025-06-28 13:55:05.170 +01:00 [INF] HTTP GET /api/users responded 200 in 4.5409 ms
+2025-06-28 14:16:43.934 +01:00 [INF] HTTP POST /api/users/login responded 200 in 211.9402 ms
+2025-06-28 14:16:46.709 +01:00 [INF] HTTP OPTIONS /api/users responded 204 in 6.9986 ms
+2025-06-28 14:16:48.006 +01:00 [INF] HTTP GET /api/users responded 200 in 1291.1110 ms
+2025-06-28 14:17:17.482 +01:00 [INF] HTTP GET /api/users responded 401 in 1.0673 ms
+2025-06-28 14:17:17.538 +01:00 [INF] HTTP POST /api/users/refreshToken responded 200 in 20.6701 ms
+2025-06-28 14:17:17.631 +01:00 [INF] HTTP GET /api/users responded 401 in 0.7304 ms
+2025-06-28 14:17:17.671 +01:00 [INF] HTTP GET /api/users responded 200 in 6.2745 ms
+2025-06-28 16:07:51.032 +01:00 [INF] HTTP OPTIONS /api/users responded 204 in 3.0133 ms
+2025-06-28 16:07:53.716 +01:00 [INF] HTTP GET /api/users responded 401 in 2667.4232 ms
+2025-06-28 16:07:55.954 +01:00 [ERR] HTTP POST /api/users/refreshToken responded 500 in 2204.6253 ms
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '28/06/2025 1:17:47 PM', Current time (UTC): '28/06/2025 3:07:55 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Infrastracture.Authentication.JwtProvider.GetTokenPrincipal(String token) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Infrastracture\Authentication\JwtProvider.cs:line 126
+   at Infrastracture.Authentication.JwtProvider.RefreshTokenToUser(RefreshTokenCommand refreshTokenDTO) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Infrastracture\Authentication\JwtProvider.cs:line 80
+   at Application.Users.Commands.RefreshToken.RefreshTokenCommandHandler.Handle(RefreshTokenCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\Users\Commands\RefreshToken\RefreshTokenCommandHandler.cs:line 24
+   at SpaceOptima_API_Manufactor.Controllers.UsersController.GenerateJWTFromRefershToken(RefreshTokenCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\UsersController.cs:line 97
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-06-28 16:07:56.128 +01:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '28/06/2025 1:17:47 PM', Current time (UTC): '28/06/2025 3:07:55 PM'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, JwtSecurityToken jwtToken, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateTokenPayload(JwtSecurityToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateJWS(String token, TokenValidationParameters validationParameters, BaseConfiguration currentConfiguration, SecurityToken& signatureValidatedToken, ExceptionDispatchInfo& exceptionThrown)
+--- End of stack trace from previous location ---
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, JwtSecurityToken outerToken, TokenValidationParameters validationParameters, SecurityToken& signatureValidatedToken)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.ValidateToken(String token, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
+   at Infrastracture.Authentication.JwtProvider.GetTokenPrincipal(String token) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Infrastracture\Authentication\JwtProvider.cs:line 126
+   at Infrastracture.Authentication.JwtProvider.RefreshTokenToUser(RefreshTokenCommand refreshTokenDTO) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Infrastracture\Authentication\JwtProvider.cs:line 80
+   at Application.Users.Commands.RefreshToken.RefreshTokenCommandHandler.Handle(RefreshTokenCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\Users\Commands\RefreshToken\RefreshTokenCommandHandler.cs:line 24
+   at SpaceOptima_API_Manufactor.Controllers.UsersController.GenerateJWTFromRefershToken(RefreshTokenCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\UsersController.cs:line 97
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2025-06-28 16:07:56.193 +01:00 [ERR] HTTP POST /error responded 500 in 41.5450 ms
+2025-06-28 16:07:56.265 +01:00 [INF] HTTP GET /api/users responded 401 in 0.9446 ms
+2025-06-29 14:34:40.889 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-29 14:34:56.039 +01:00 [INF] HTTP GET /notifications responded 101 in 15156.0604 ms
+2025-06-29 14:35:23.474 +01:00 [INF] HTTP GET /notifications responded 101 in 15004.8654 ms
+2025-06-29 14:35:48.054 +01:00 [INF] HTTP GET /notifications responded 101 in 15005.3320 ms
+2025-06-29 14:37:26.895 +01:00 [INF] HTTP GET /notifications responded 101 in 15003.7150 ms
+2025-06-29 14:38:18.966 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-29 14:38:34.024 +01:00 [INF] HTTP GET /notifications responded 101 in 15061.2438 ms
+2025-06-29 14:39:46.344 +01:00 [INF] HTTP GET /notifications responded 101 in 15010.9710 ms
+2025-06-29 14:40:53.742 +01:00 [INF] HTTP GET /notifications responded 101 in 15008.3614 ms
+2025-06-29 14:48:16.744 +01:00 [INF] HTTP GET /notifications responded 101 in 15009.8932 ms
+2025-06-29 14:50:26.524 +01:00 [INF] HTTP GET /notifications responded 101 in 103229.7546 ms
+2025-06-29 14:50:46.982 +01:00 [INF] HTTP GET /notifications responded 101 in 10996.7118 ms
+2025-06-29 14:51:12.956 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-06-29 14:51:18.533 +01:00 [INF] HTTP GET /notifications responded 101 in 5582.4046 ms
+2025-07-07 16:36:28.205 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 16:36:29.343 +01:00 [INF] HTTP GET /WeatherForecast responded 200 in 1143.1279 ms
+2025-07-07 16:43:26.980 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 16:43:31.848 +01:00 [ERR] HTTP GET /Notifications responded 500 in 4872.8576 ms
+2025-07-07 16:45:53.294 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 16:45:55.364 +01:00 [INF] HTTP GET /Notifications responded 417 in 2076.5149 ms
+2025-07-07 20:00:08.462 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:00:21.392 +01:00 [INF] HTTP POST /api/users/login responded 400 in 13073.6102 ms
+2025-07-07 20:00:54.856 +01:00 [INF] HTTP POST /api/users/login responded 400 in 402.4382 ms
+2025-07-07 20:01:45.267 +01:00 [INF] HTTP POST /api/users/ responded 200 in 2434.7012 ms
+2025-07-07 20:02:03.118 +01:00 [INF] HTTP POST /api/users/login responded 200 in 3667.7604 ms
+2025-07-07 20:02:03.220 +01:00 [INF] HTTP POST /api/notifications responded 415 in 20.1444 ms
+2025-07-07 20:05:47.935 +01:00 [INF] HTTP GET /api/users responded 200 in 4153.4566 ms
+2025-07-07 20:06:05.714 +01:00 [INF] HTTP POST /api/users/login responded 200 in 470.5095 ms
+2025-07-07 20:06:06.141 +01:00 [INF] HTTP POST /api/notifications responded 415 in 9.7959 ms
+2025-07-07 20:09:46.970 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:09:56.841 +01:00 [INF] HTTP POST /api/users/login responded 200 in 9873.1751 ms
+2025-07-07 20:09:57.144 +01:00 [INF] HTTP POST /api/notifications responded 415 in 38.7589 ms
+2025-07-07 20:11:57.369 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:12:07.659 +01:00 [INF] HTTP GET /api/users responded 200 in 10333.8902 ms
+2025-07-07 20:12:14.160 +01:00 [INF] HTTP POST /api/users/login responded 200 in 1543.5976 ms
+2025-07-07 20:12:14.305 +01:00 [INF] HTTP POST /api/notifications responded 415 in 17.7383 ms
+2025-07-07 20:13:28.077 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:13:37.199 +01:00 [INF] HTTP GET /api/users responded 200 in 9127.9733 ms
+2025-07-07 20:13:43.240 +01:00 [INF] HTTP POST /api/users/login responded 200 in 1552.6618 ms
+2025-07-07 20:13:43.596 +01:00 [ERR] HTTP POST /api/notifications responded 500 in 140.3011 ms
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Application.Device.Commands.Create.CreateUserDeviceCommandHandler.Handle(CreateUserDeviceCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\UserDevice\Commands\Create\CreateUserDeviceCommandHandler.cs:line 41
+   at SpaceOptima_API_Manufactor.Controllers.NotificationsController.AddFCMToken(CreateUserDeviceCommand command, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\NotificationsController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-07-07 20:13:43.827 +01:00 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Application.Device.Commands.Create.CreateUserDeviceCommandHandler.Handle(CreateUserDeviceCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\UserDevice\Commands\Create\CreateUserDeviceCommandHandler.cs:line 41
+   at SpaceOptima_API_Manufactor.Controllers.NotificationsController.AddFCMToken(CreateUserDeviceCommand command, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\NotificationsController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2025-07-07 20:13:44.115 +01:00 [ERR] HTTP POST /error responded 500 in 46.5546 ms
+2025-07-07 20:17:52.719 +01:00 [INF] HTTP GET /api/users responded 200 in 133.0794 ms
+2025-07-07 20:18:05.357 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:18:11.396 +01:00 [INF] HTTP POST /api/users/login responded 200 in 6041.4925 ms
+2025-07-07 20:18:12.031 +01:00 [ERR] HTTP POST /api/notifications responded 500 in 462.3522 ms
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Application.Device.Commands.Create.CreateUserDeviceCommandHandler.Handle(CreateUserDeviceCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\UserDevice\Commands\Create\CreateUserDeviceCommandHandler.cs:line 45
+   at SpaceOptima_API_Manufactor.Controllers.NotificationsController.AddFCMToken(CreateUserDeviceCommand command, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\NotificationsController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-07-07 20:18:12.599 +01:00 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Application.Device.Commands.Create.CreateUserDeviceCommandHandler.Handle(CreateUserDeviceCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\UserDevice\Commands\Create\CreateUserDeviceCommandHandler.cs:line 45
+   at SpaceOptima_API_Manufactor.Controllers.NotificationsController.AddFCMToken(CreateUserDeviceCommand command, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\NotificationsController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2025-07-07 20:18:12.880 +01:00 [ERR] HTTP POST /error responded 500 in 59.4747 ms
+2025-07-07 20:22:37.875 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:22:44.827 +01:00 [INF] HTTP GET /api/users responded 200 in 6956.3554 ms
+2025-07-07 20:22:53.896 +01:00 [INF] HTTP POST /api/users/login responded 200 in 1929.1846 ms
+2025-07-07 20:22:54.677 +01:00 [ERR] HTTP POST /api/notifications responded 500 in 198.7096 ms
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Application.Device.Commands.Create.CreateUserDeviceCommandHandler.Handle(CreateUserDeviceCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\UserDevice\Commands\Create\CreateUserDeviceCommandHandler.cs:line 45
+   at SpaceOptima_API_Manufactor.Controllers.NotificationsController.AddFCMToken(CreateUserDeviceCommand command, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\NotificationsController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-07-07 20:22:54.718 +01:00 [ERR] An unhandled exception has occurred while executing the request.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at Application.Device.Commands.Create.CreateUserDeviceCommandHandler.Handle(CreateUserDeviceCommand request, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\Application\UserDevice\Commands\Create\CreateUserDeviceCommandHandler.cs:line 45
+   at SpaceOptima_API_Manufactor.Controllers.NotificationsController.AddFCMToken(CreateUserDeviceCommand command, CancellationToken cancellationToken) in D:\DEV\SO_Backend\SO_BackendManufactor\src\SpaceOptima_API_Manufactor\Controllers\NotificationsController.cs:line 38
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2025-07-07 20:22:54.860 +01:00 [ERR] HTTP POST /error responded 500 in 55.1789 ms
+2025-07-07 20:24:36.928 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-07 20:24:43.481 +01:00 [INF] HTTP GET /api/users responded 200 in 6555.5996 ms
+2025-07-07 20:24:50.216 +01:00 [INF] HTTP POST /api/users/login responded 200 in 2365.6088 ms
+2025-07-07 20:24:51.062 +01:00 [INF] HTTP POST /api/notifications responded 200 in 678.1618 ms
+2025-07-07 20:25:31.235 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 2760.9400 ms
+2025-07-07 20:25:58.070 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 238.6992 ms

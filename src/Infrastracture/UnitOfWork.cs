@@ -12,8 +12,11 @@ namespace Infrastracture
         {
             _applicationDbContext = applicationDbContext;
             Users = new UserRepository(applicationDbContext);
+            UserDevices = new UserDeviceRepository(applicationDbContext);
         }
         public IUserRepository Users { get; private set; }
+
+        public IUserDeviceRepository UserDevices { get; private set; }
 
         public async Task CompleteAsync()
         {

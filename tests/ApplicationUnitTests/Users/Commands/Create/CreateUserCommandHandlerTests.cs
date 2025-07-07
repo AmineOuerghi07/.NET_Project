@@ -18,7 +18,7 @@ namespace ApplicationUnitTests.Users.Commands.Create
 
         // T1_T2_T3 => Naming convention (pretty good imo)
 
-        private static readonly CreateUserCommand Command = new CreateUserCommand("Test", "test@test.com", "Test123*", false, Domain.Enum.UserStatus.Admin);
+        private static readonly CreateUserCommand Command = new CreateUserCommand("Test", "test@test.com", "Test123*");
 
         private CreateUserCommandHandler _handler;
 

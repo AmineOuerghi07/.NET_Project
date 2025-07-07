@@ -1,8 +1,11 @@
 using Application;
 using Application.Abstractions;
 using Domain.Repositories;
+using FirebaseAdmin;
+using Google.Apis.Auth.OAuth2;
 using Infrastracture;
 using Infrastracture.Authentication;
+using Infrastracture.Notification;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc.Infrastructure;
@@ -20,6 +23,18 @@ using SpaceOptima_API_Manufactor.OptionsSetup;
 
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
+
+string firebaseCredentialPath = "firebase-credentials.json";
+
+if (FirebaseApp.DefaultInstance == null)
+{
+    FirebaseApp.Create(new AppOptions()
+    {
+        Credential = GoogleCredential.FromFile(firebaseCredentialPath)
+    });
+}
+
+
 // Add services to the container.
 builder.Services.AddControllers();
 
@@ -27,10 +42,12 @@ builder.Services.AddControllers();
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 options.UseSqlServer(builder.Configuration.GetConnectionString(ConstantStrings.Connection)));
 
+// Injecting the other layers
 
 builder.Services.AddAppilication().
                  AddInfrastracture();
 
+//builder.Services.AddSignalR();
 
 // Services Setup
 builder.Services.AddTransient<IUnitOfWork, UnitOfWork>();
@@ -43,6 +60,9 @@ builder.Services.AddMappings();
 
 builder.Services.AddSingleton<ProblemDetailsFactory, SpaceOptimaProblemDefaultFactory>();
 builder.Services.AddSingleton<IOktaProvider, OktaProvider>();
+
+builder.Services.AddScoped<INotificationService, FirebaseNotificationService>();
+
 
 builder.Services.AddDataProtection();
 
@@ -157,5 +177,7 @@ app.UseCors(ConstantStrings.CorsPolicy);
 app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
+
+//app.MapHub<NotificationsHub>("notifications");
 
 app.Run();

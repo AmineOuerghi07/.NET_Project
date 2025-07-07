@@ -1,11 +1,10 @@
 ﻿
 using Application.Abstractions;
-using Domain.Repositories;
-
 using Domain.Entities;
+using Domain.Repositories;
+using Domain.ValueObjects;
 using Google.Authenticator;
 using System.Security.Cryptography;
-using Domain.ValueObjects;
 
 namespace Infrastracture.Authentication
 {
@@ -21,39 +20,39 @@ namespace Infrastracture.Authentication
 
         public async Task<string?> GenerateQrCodeUri(Guid id)
         {
-            var tfa = new TwoFactorAuthenticator();
+            TwoFactorAuthenticator tfa = new TwoFactorAuthenticator();
             User? user = await _unitOfWork.Users.GetByIdAsync(id);
             if (user == null)
             {
                 return null;
             }
-            if (user.UserSecretTFA.Value == null|| user.UserSecretTFA.Value=="")
+            if (user.UserSecretTFA.Value == null || user.UserSecretTFA.Value == "")
             {
-                var userSecretTFA = UserSecretTFA.Create(GenerateSecretTFA());
+                FluentResults.Result<UserSecretTFA> userSecretTFA = UserSecretTFA.Create(GenerateSecretTFA());
 
                 user.SetUserSecret(userSecretTFA.Value);
                 _unitOfWork.Users.Update(user);
                 await _unitOfWork.CompleteAsync();
             }
 
-            var secretKey = user.UserSecretTFA.Value + id;
+            string secretKey = user.UserSecretTFA.Value + id;
 
-            var setupInfo = tfa.GenerateSetupCode("Space Optima", id.ToString(), secretKey, false, 300);
+            SetupCode setupInfo = tfa.GenerateSetupCode("Space Optima", id.ToString(), secretKey, false, 300);
 
-            
-          
+
+
 
             return setupInfo.ManualEntryKey;
         }
 
         public async Task<User?> ValidateTwoFactorPin(Guid id, string passcode)
         {
-            var tfa = new TwoFactorAuthenticator();
+            TwoFactorAuthenticator tfa = new TwoFactorAuthenticator();
 
-            var user = await _unitOfWork.Users.GetByIdAsync(id);
-            var secretKey = user.UserSecretTFA.Value + Convert.ToString(id);
-            var valid = tfa.ValidateTwoFactorPIN(secretKey, passcode);
-            
+            User? user = await _unitOfWork.Users.GetByIdAsync(id);
+            string secretKey = user.UserSecretTFA.Value + Convert.ToString(id);
+            bool valid = tfa.ValidateTwoFactorPIN(secretKey, passcode);
+
             if (valid && passcode == tfa.GetCurrentPIN(secretKey))
             {
                 return user;
@@ -62,11 +61,11 @@ namespace Infrastracture.Authentication
             return null;
         }
 
-        private string GenerateSecretTFA()
+        private static string GenerateSecretTFA()
         {
-            var randomNumber = new byte[64];
+            byte[] randomNumber = new byte[64];
 
-            using (var numberGenerator = RandomNumberGenerator.Create())
+            using (RandomNumberGenerator numberGenerator = RandomNumberGenerator.Create())
             {
                 numberGenerator.GetBytes(randomNumber);
             }
