@@ -10853,3 +10853,16 @@ System.NullReferenceException: Object reference not set to an instance of an obj
 2025-07-07 20:24:51.062 +01:00 [INF] HTTP POST /api/notifications responded 200 in 678.1618 ms
 2025-07-07 20:25:31.235 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 2760.9400 ms
 2025-07-07 20:25:58.070 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 238.6992 ms
+2025-07-08 11:29:00.962 +01:00 [WRN] Failed to determine the https port for redirect.
+2025-07-08 11:29:08.549 +01:00 [INF] HTTP POST /api/notifications/test responded 404 in 7598.9049 ms
+2025-07-08 11:30:31.097 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 3596.6300 ms
+2025-07-08 11:34:11.072 +01:00 [INF] HTTP POST /api/users/login responded 200 in 5553.9799 ms
+2025-07-08 11:34:13.105 +01:00 [INF] HTTP POST /api/notifications responded 200 in 1880.4107 ms
+2025-07-08 11:35:00.414 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 281.8829 ms
+2025-07-08 11:39:41.551 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 374.6058 ms
+2025-07-08 11:40:00.344 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 137.8257 ms
+2025-07-08 17:48:37.953 +01:00 [INF] HTTP POST /api/users/login responded 200 in 4986.5184 ms
+2025-07-08 17:48:38.562 +01:00 [INF] HTTP POST /api/notifications responded 200 in 247.2244 ms
+2025-07-08 17:48:54.697 +01:00 [INF] HTTP GET /api/users responded 200 in 4684.2750 ms
+2025-07-08 17:49:01.248 +01:00 [INF] HTTP GET /api/users responded 200 in 66.4758 ms
+2025-07-08 17:49:45.465 +01:00 [INF] HTTP POST /api/notifications/test responded 200 in 1002.2208 ms

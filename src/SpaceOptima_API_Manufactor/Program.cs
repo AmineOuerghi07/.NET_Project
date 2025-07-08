@@ -50,7 +50,6 @@ builder.Services.AddAppilication().
 //builder.Services.AddSignalR();
 
 // Services Setup
-builder.Services.AddTransient<IUnitOfWork, UnitOfWork>();
 builder.Host.UseSerilog((context, configuration) =>
 configuration.ReadFrom.Configuration(context.Configuration));
 
@@ -63,6 +62,7 @@ builder.Services.AddSingleton<IOktaProvider, OktaProvider>();
 
 builder.Services.AddScoped<INotificationService, FirebaseNotificationService>();
 
+builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 
 builder.Services.AddDataProtection();
 

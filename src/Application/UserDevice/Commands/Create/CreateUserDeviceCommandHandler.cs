@@ -44,6 +44,9 @@ namespace Application.Device.Commands.Create
             {
                 if (device.UserID == userId)
                 {
+                    device.LastUpdatedAt = DateTime.UtcNow;
+                    _unitOfWork.UserDevices.Update(device, cancellationToken);
+                    await _unitOfWork.CompleteAsync();
                     return device;
                 }
                 else

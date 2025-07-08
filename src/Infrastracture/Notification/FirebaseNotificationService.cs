@@ -1,6 +1,5 @@
 ﻿using Application.Abstractions;
 using Domain.Common.Errors;
-using Domain.Entities;
 using Domain.Repositories;
 using ErrorOr;
 using FirebaseAdmin.Messaging;
@@ -14,33 +13,33 @@ namespace Infrastracture.Notification
         {
             _unitOfWork = unitOfWork;
         }
-        public async Task<ErrorOr<UserDevice>> RegisterDeviceAsync(Guid userId, string fcmToken, string platform)
-        {
-            User? user = await _unitOfWork.Users.GetByIdAsync(userId);
-            if (user == null)
-            {
-                return Errors.User.UserNotFound;
-            }
-            UserDevice? userDevice = await _unitOfWork.UserDevices.GetByTokenAsync(fcmToken);
-            if (userDevice != null)
-            {
-                return userDevice;
-            }
+        //public async Task<ErrorOr<UserDevice>> RegisterDeviceAsync(Guid userId, string fcmToken, string platform)
+        //{
+        //    User? user = await _unitOfWork.Users.GetByIdAsync(userId);
+        //    if (user == null)
+        //    {
+        //        return Errors.User.UserNotFound;
+        //    }
+        //    UserDevice? userDevice = await _unitOfWork.UserDevices.GetByTokenAsync(fcmToken);
+        //    if (userDevice != null)
+        //    {
+        //        return userDevice;
+        //    }
 
-            userDevice = new UserDevice(
-            Guid.NewGuid(),
-               fcmToken,
-               userId,
-               platform,
-               DateTime.UtcNow,
-               DateTime.UtcNow
-               );
-            _unitOfWork.UserDevices.Add(userDevice);
+        //    userDevice = new UserDevice(
+        //    Guid.NewGuid(),
+        //       fcmToken,
+        //       userId,
+        //       platform,
+        //       DateTime.UtcNow,
+        //       DateTime.UtcNow
+        //       );
+        //    _unitOfWork.UserDevices.Add(userDevice);
 
-            await _unitOfWork.CompleteAsync();
+        //    await _unitOfWork.CompleteAsync();
 
-            return userDevice;
-        }
+        //    return userDevice;
+        //}
 
         public async Task<ErrorOr<bool>> SendNotificationToUserAsync(Guid userId, string title, string body)
         {
@@ -82,10 +81,10 @@ namespace Infrastracture.Notification
         }
 
 
-        public async Task UnregisterDeviceAsync(string fcmToken)
-        {
-            await _unitOfWork.UserDevices.DeleteByToken(fcmToken);
-        }
+        //public async Task UnregisterDeviceAsync(string fcmToken)
+        //{
+        //    await _unitOfWork.UserDevices.DeleteByToken(fcmToken);
+        //}
 
         public async Task<ErrorOr<bool>> ValidateTokenAsync(string fcmToken)
         {
